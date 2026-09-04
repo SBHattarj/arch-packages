@@ -20,6 +20,7 @@ nvidia-open-dkms
 python-distutils-extra
 qt6-wayland
 raylib
+reaper
 rofi
 scrcpy
 steam

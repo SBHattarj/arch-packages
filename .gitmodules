@@ -67,3 +67,6 @@
 [submodule "wld-git"]
 	path = wld-git
 	url = https://aur.archlinux.org/wld-git.git
+[submodule "lmstudio-bin"]
+	path = lmstudio-bin
+	url = https://aur.archlinux.org/lmstudio-bin.git
