@@ -17,13 +17,16 @@ meson
 mpv
 networkmanager
 nvidia-open-dkms
+ppsspp
 python-distutils-extra
 qt6-wayland
 raylib
 reaper
 rofi
+scons
 scrcpy
 steam
+sway
 swaync
 tmux
 ttf-fira-code
